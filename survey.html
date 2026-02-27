@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Feedback Survey</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #e0e0ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .survey-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+            border: 1px solid #c0c0ff;
+        }
+
+        h1 {
+            color: #6a0dad;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #4a0080;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #a0a0ff; /* Bluish-purple border for inputs */
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+            color: #333;
+            background-color: #f8f8ff; /* Lightest bluish-purple background for inputs */
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        textarea:focus,
+        select:focus {
+            border-color: #8a2be2; /* Brighter bluish-purple on focus */
+            outline: none;
+            box-shadow: 0 0 5px rgba(138, 43, 226, 0.5);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .radio-group label {
+            display: inline-block;
+            margin-right: 15px;
+            font-weight: normal;
+            color: #333;
+        }
+
+        .radio-group input[type="radio"] {
+            margin-right: 5px;
+            accent-color: #8a2be2;
+        }
+
+        
+        button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #8a2be2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 30px;
+        }
+
+        button:hover {
+            background-color: #6a0dad;
+        }
+        button-home {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #8a2be2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 30px;
+        }
+
+        button-home:hover {
+            background-color: #6a0dad;
+        }
+    </style>
+</head>
+<body>
+    <div class="survey-container">
+        <h1>Portfolio Feedback Survey</h1>
+        <form>
+            <div class="form-group">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name">
+            </div>
+
+
+            <div class="form-group">
+                <label for="overall-impression">Overall Impression of the Portfolio:</label>
+                <select id="overall-impression" name="overall-impression" required>
+                    <option value="">Please select...</option>
+                    <option value="excellent">Excellent!</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="needs-improvement">Needs Improvement</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>What aspects stood out to you the most?</label>
+                <textarea id="stand-out" name="stand-out" rows="3"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Was the navigation clear and intuitive?</label>
+                <div class="radio-group">
+                    <input type="radio" id="nav-yes" name="navigation" value="yes" required>
+                    <label for="nav-yes">Yes</label>
+                    <input type="radio" id="nav-no" name="navigation" value="no">
+                    <label for="nav-no">No</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="suggestions">Any suggestions for improvement?</label>
+                <textarea id="suggestions" name="suggestions" rows="4"></textarea>
+            </div>
+
+            <button type="submit">Submit Feedback</button>
+              

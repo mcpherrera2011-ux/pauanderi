@@ -1,0 +1,91 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body{
+background:#D8BEE5;
+color:#58506C;
+padding:40px 20px;
+}
+
+/* CONTAINER */
+.container{
+max-width:800px;
+margin:auto;
+}
+
+/* PROFILE CARD */
+.profile-card{
+background:#F3E4F5;
+border-radius:20px;
+padding:30px;
+text-align:center;
+box-shadow:0 6px 15px rgba(0,0,0,0.08);
+margin-bottom:30px;
+}
+
+.profile-img{
+width:170px;
+height:170px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #58506C;
+margin-bottom:15px;
+}
+
+.profile-name{
+font-size:1.9rem;
+font-weight:bold;
+}
+
+/* SECTIONS */
+.section{
+background:#F9F1FA;
+padding:25px;
+border-radius:18px;
+margin-bottom:20px;
+box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+.section h2{
+text-align:center;
+margin-bottom:12px;
+font-size:1.5rem;
+}
+
+.section p{
+text-align:center;
+line-height:1.7;
+}
+
+/* LIST */
+.list{
+text-align:center;
+margin-top:10px;
+line-height:1.8;
+}
+
+/* BACK BUTTON */
+.back{
+display:block;
+text-align:center;
+margin-top:25px;
+text-decoration:none;
+background:#58506C;
+color:white;
+padding:12px;
+border-radius:12px;
+width:220px;
+margin-left:auto;
+margin-right:auto;
+transition:.3s;
+}
+
+.back:hover{
+background:#7a6f97;
+}
